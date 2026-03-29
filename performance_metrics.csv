@@ -1,0 +1,4 @@
+Label,Cumulative Return,Annualized Return,Annualized Volatility,Sharpe Ratio,Max Drawdown,Hit Rate,Avg Weekly Return
+Strategy (Gross),171.49%,57.71%,25.53%,2.261,-22.45%,60.53%,0.9408%
+Strategy (Net),146.38%,50.88%,25.50%,1.995,-23.47%,57.89%,0.8548%
+Benchmark (EW-10),97.79%,36.49%,16.26%,2.244,-12.35%,62.28%,0.6254%
